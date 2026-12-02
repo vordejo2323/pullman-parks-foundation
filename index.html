@@ -303,7 +303,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
   document.getElementById('raised-label').textContent='$'+raised.toLocaleString('en-US');
   document.getElementById('bar-fill').style.width=pct+'%';
   var left=goal-raised;
-  document.getElementById('togo-label').textContent=left>0?('$'+left.toLocaleString('en-US')+' to go to reach the goal.'):'Goal reached. Thank you, Pullman.';
+  document.getElementById('togo-label').textContent=left>0?('$'+left.toLocaleString('en-US')+' to go to reach the goal by December 15.'):'Goal reached. Thank you, Pullman.';
   el.querySelector('[role=progressbar]').setAttribute('aria-valuenow',String(Math.min(raised,goal)));
 })();
 function sendPledge(e){
