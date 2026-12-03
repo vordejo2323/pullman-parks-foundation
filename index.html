@@ -66,6 +66,15 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .progress .amt{font-family:'Bricolage Grotesque',Arial,sans-serif;font-weight:800;font-size:32px;color:var(--deep)}
 .bar{height:16px;background:#fff;border-radius:8px;overflow:hidden;border:1px solid #D9CDAE}
 .bar span{display:block;height:100%;background:var(--green)}
+.bars{display:flex;gap:8px;align-items:flex-start}
+.seg{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.seg.now .bar{height:22px;border-radius:11px;border:2px solid var(--deep)}
+.seg.next .bar{height:22px;border-radius:11px;background:transparent;border:2px dashed #B9AD8C}
+.seg.next .bar span{background:var(--sage)}
+.seg .lab{display:flex;flex-direction:column;font-size:15px;line-height:1.3}
+.seg.now .lab b{color:var(--deep);font-size:16px}
+.seg.next .lab,.seg.next .lab b{color:var(--muted);font-weight:600}
+.progress .nextnote{margin:0;font-size:15px;color:var(--muted)}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px}
 .grid3 > div{display:flex;flex-direction:column;gap:8px}
 .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #C9D6C4}
@@ -173,10 +182,14 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 </div>
 
 <!-- To update progress: change data-raised below to total pledged (whole dollars, no comma). -->
-<div class="progress" id="progress" data-raised="4875" data-goal="6897">
+<div class="progress" id="progress" data-raised="4875" data-goal="6897" data-goal2="6897">
 <div class="top"><span class="amt"><span id="raised-label">$0</span> pledged</span><span style="font-weight:600;color:var(--muted)">of the $6,897 spring goal</span></div>
-<div class="bar" role="progressbar" aria-label="Spring 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill" style="width:0%"></span></div>
+<div class="bars">
+<div class="seg now"><div class="bar" role="progressbar" aria-label="Spring 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill" style="width:0%"></span></div><div class="lab"><b>Part one: spring 2027</b><span>$6,897 by December 15</span></div></div>
+<div class="seg next"><div class="bar" role="progressbar" aria-label="Fall 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill2" style="width:0%"></span></div><div class="lab"><b>Part two: fall 2027</b><span>another $6,897</span></div></div>
+</div>
 <div class="togo"><strong id="togo-label"></strong> <a href="#pledge">Make a pledge</a></div>
+<p class="nextnote">Spring comes first. The same amount will keep the Teen Center open for the second half of 2027.</p>
 </div>
 
 <div class="grid3">
@@ -302,9 +315,16 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
   var pct=Math.min(100,Math.round(raised/goal*100));
   document.getElementById('raised-label').textContent='$'+raised.toLocaleString('en-US');
   document.getElementById('bar-fill').style.width=pct+'%';
-  var left=goal-raised;
-  document.getElementById('togo-label').textContent=left>0?('$'+left.toLocaleString('en-US')+' to go to reach the goal by December 15.'):'Goal reached. Thank you, Pullman.';
-  el.querySelector('[role=progressbar]').setAttribute('aria-valuenow',String(Math.min(raised,goal)));
+  var goal2=parseInt(el.dataset.goal2||'0',10);
+  var over=Math.max(0,raised-goal);
+  var pct2=goal2?Math.min(100,Math.round(over/goal2*100)):0;
+  document.getElementById('bar-fill2').style.width=pct2+'%';
+  var left=goal-raised, left2=goal2-over;
+  var fmt=function(n){return '$'+n.toLocaleString('en-US');};
+  document.getElementById('togo-label').textContent=left>0?(fmt(left)+' to go to reach the spring goal by December 15.'):(left2>0?('Spring goal reached. '+fmt(left2)+' to go for fall 2027.'):'Both 2027 goals reached. Thank you, Pullman.');
+  var bars=el.querySelectorAll('[role=progressbar]');
+  bars[0].setAttribute('aria-valuenow',String(Math.min(raised,goal)));
+  bars[1].setAttribute('aria-valuenow',String(Math.min(over,goal2)));
 })();
 function sendPledge(e){
   e.preventDefault();
