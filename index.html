@@ -118,6 +118,12 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--green)}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin-top:10px;max-width:720px}
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px}
+.news-item{display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid var(--rule);border-radius:14px;background:#fff;text-decoration:none;color:inherit}
+.news-item:hover{border-color:var(--green)}
+.news-item .src{font-weight:700;font-size:13px;letter-spacing:2px;color:var(--green)}
+.news-item b{font-size:19px;line-height:1.35}
+.news-item .more{color:var(--muted);font-size:15px}
 .about .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:48px}
 .about .col{display:flex;flex-direction:column;gap:14px}
 .board div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
@@ -301,6 +307,19 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <div><b>Helene Hopkins, Secretary</b><span>Designated Broker, Helene's Property Place</span></div>
 <div><b>Jordan Vorderbrueggen, Founder and Treasurer</b><span>Realtor, Woodbridge Real Estate</span></div>
 </div>
+</div>
+</div>
+</section>
+
+<section id="news" class="block news">
+<div class="wrap">
+<div class="intro">
+<p class="eyebrow">IN THE NEWS</p>
+<h2>Local coverage of the Foundation</h2>
+</div>
+<div class="news-list">
+<a class="news-item" href="https://pullmanradio.com/new-pullman-parks-and-recreation-foundation-launches-effort-to-save-teen-center/" target="_blank" rel="noopener"><span class="src">PULLMAN RADIO NEWS &middot; DECEMBER 1, 2026</span><b>New Pullman Parks and Recreation Foundation Launches Effort to Save Teen Center</b><span class="more">By Evan Ellis. Read the story</span></a>
+<a class="news-item" href="https://www.dnews.com/local-news/pullman-parks-and-recreation-foundation-raising-funds-to-keep-the-teen-center-open-ef2b772e" target="_blank" rel="noopener"><span class="src">MOSCOW PULLMAN DAILY NEWS &middot; DECEMBER 3, 2026</span><b>Pullman Parks and Recreation Foundation raising funds to keep The Teen Center open</b><span class="more">By Emily Pearce. Read the story</span></a>
 </div>
 </div>
 </section>
