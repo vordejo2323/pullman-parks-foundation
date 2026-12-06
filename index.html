@@ -118,6 +118,12 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--green)}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin-top:10px;max-width:720px}
+.story{display:flex;flex-direction:column;gap:20px;max-width:860px}
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;display:flex;flex-direction:column;gap:22px;border-left:4px solid var(--sage)}
+.timeline li{display:flex;flex-direction:column;gap:4px}
+.timeline .yr{font-family:'Bricolage Grotesque',Arial,sans-serif;font-weight:700;font-size:20px;color:var(--deep)}
+.timeline p{margin:0}
+.story .src{font-size:14px;color:var(--muted);margin:0}
 .news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px}
 .news-item{display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid var(--rule);border-radius:14px;background:#fff;text-decoration:none;color:inherit}
 .news-item:hover{border-color:var(--green)}
@@ -218,6 +224,23 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <div class="row total"><span>Total, 104 afternoons</span><span>$6,897</span></div>
 </div>
 </div>
+
+<div class="story" id="story">
+<h3>How the Teen Center got here</h3>
+<ul class="timeline">
+<li><span class="yr">2020 to 2022</span><p>The Pullman Recreation Center opens in June 2020 and starts free open gym that fall. By 2022, with students back in school, the building is full of kids and families looking for something to do.</p></li>
+<li><span class="yr">2024, year one</span><p>The Teen Center opens for Lincoln Middle School students who were showing up to open gym every afternoon but not joining in. A coordinator and a recreation leader run games, movies, and gym activities with snacks. Passes cost $1 a day, $15 a month, or $75 a year, and 154 students sign up for a daily pass. Kids have a place to go, but the programming is not yet what staff hoped for.</p></li>
+<li><span class="yr">2025, year two</span><p>A new coordinator and two WSU students build more structured afternoons with field trips, guest speakers, movies, and games, and snacks become part of the activity. Fewer students sign up, with 68 on daily passes, but the ones who come are there to take part. It starts to feel like a space made for and by the kids who use it.</p></li>
+<li><span class="yr">2026, year three</span><p>Families ask for a free program and a grant makes it possible. Then City budget cuts arrive in the middle of the grant, and Parks and Recreation can no longer subsidize the program. The grant covers one coordinator through December, with no recreation leaders to help. Even so, staff report the biggest turnout yet: 39 students registered, 10 to 15 every afternoon, and more than 5 who never miss a day.</p></li>
+</ul>
+</div>
+
+<div class="grid3">
+<div><h3>What closing would mean</h3><p>Some students would stop coming to the Rec Center altogether. Others would keep showing up because it is a safe place to be after school, but open gym is not their place, and there would be nothing else there for them.</p></div>
+<div><h3>Why spring costs more than fall</h3><p>Spring is the longest stretch of the school year. The program runs January 4 to June 10, about 19 afternoons a month, closing only for holidays and Pullman School District no school days. That is roughly 104 afternoons, with the coordinator working about two hours each day plus planning time.</p></div>
+<div><h3>Who runs it</h3><p>The coordinator who built this fall's program is a returning staff member from 2025. He plans every afternoon, from weekly movies and cooking to guest speakers and time in the gym, and keeps the room open and welcoming to every student who walks in.</p></div>
+</div>
+<p class="small">Program history and numbers were provided by Pullman Parks and Recreation staff in October 2026.</p>
 </div>
 </section>
 
