@@ -253,7 +253,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <div class="steps">
 <div class="step"><b>Make a pledge</b><p>Use the form below, email, or call. No payment yet.</p></div>
 <div class="step"><b>Pay by card or check</b><p>Pay online by card or bank transfer, or mail a check to the Foundation at P.O. Box 341. The IRS recognizes the Foundation as a 501(c)(3) public charity, so your gift is tax deductible.</p></div>
-<div class="step"><b>Your gift goes to the program</b><p>The Foundation grants the funds to the City restricted to the Teen Center. Gifts already pledged for spring are due January 7.</p></div>
+<div class="step"><b>Pay by January 7</b><p>The Foundation grants the funds to the City restricted to the Teen Center.</p></div>
 </div>
 <div class="tiers">
 <div class="tier"><div class="amt">$3,500</div><div class="nm">Semester Sponsor</div><p>Half the coordinator for a semester, with presenting sponsor recognition.</p></div>
@@ -278,7 +278,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <label>Name for recognition<input type="text" name="credit"></label>
 <label class="check full"><input type="checkbox" name="anon"> Please list my gift as anonymous</label>
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-<p class="small full">Payment for spring gifts is due January 7. You can pay by card or check, with details just below. Gifts are tax deductible.</p>
+<p class="small full">Payment is due January 7. You can pay by card or check, with details just below. Gifts are tax deductible.</p>
 <p class="full pledge-msg" id="pledge-msg" role="status" aria-live="polite" hidden></p>
 <button type="submit">Send my pledge</button>
 </form>
@@ -310,7 +310,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <details><summary>How will the money be used?</summary><p>All of it goes to the program: $5,697 for the coordinator and $1,200 for snacks and activity supplies, covering about 104 afternoons from January 4 to June 10, 2027. That spring budget is funded, and new gifts go toward the same costs for fall 2027. No portion goes to Foundation overhead.</p></details>
 <details><summary>What does the program do?</summary><p>A trusted adult coordinator runs structured afternoons from 3:30 to 5:00 with cooking, guest speakers, movies, and gym time. Before the program began in 2024, more than 50 middle schoolers were in the gym each afternoon with no structure, and both Rec Center staff and LMS principals were managing the behavior that followed.</p></details>
 <details><summary>How will sponsors hear about results?</summary><p>Each sponsor receives a short report in June with attendance numbers and a breakdown of spending. Sponsors are thanked publicly unless they prefer to stay anonymous.</p></details>
-<details><summary>Is there a deadline?</summary><p>There is no deadline to pledge. The spring semester is funded and the program opens January 4. Payment for spring gifts is due by <b>January 7, 2027</b>, and new pledges go toward fall 2027.</p></details>
+<details><summary>Is there a deadline?</summary><p>There is no deadline to pledge, and payment is due by <b>January 7, 2027</b>. The spring semester is funded and the program opens January 4. New pledges go toward fall 2027.</p></details>
 </div>
 </div>
 </section>
@@ -412,7 +412,7 @@ function sendPledge(e){
     'Pledge amount':amount,
     'Recognition name':v('credit')||v('org')||v('name'),
     Anonymous:f.elements['anon'].checked?'Yes':'No',
-    Note:'Teen Center pledge, 2027.'
+    Note:'Teen Center pledge, 2027. Payment due by January 7, 2027.'
   };
   var mailFallback=function(){
     var lines=['Teen Center pledge, 2027','',
