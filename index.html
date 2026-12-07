@@ -6,7 +6,7 @@
 <title>Pullman Parks and Recreation Foundation</title>
 <meta name="description" content="A 501(c)(3) public charity raising private support for Pullman parks and recreation. Our first project is keeping the Pullman Rec Center Teen Center open in spring 2027.">
 <meta property="og:title" content="Pullman Parks and Recreation Foundation">
-<meta property="og:description" content="Help keep the Pullman Teen Center open this spring. $6,897 funds January 4 to June 10. Pledge by December 15.">
+<meta property="og:description" content="Help keep the Pullman Teen Center open in 2027. The spring semester is funded, and new pledges go toward the fall.">
 <meta property="og:image" content="share-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -208,7 +208,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <div class="progress" id="progress" data-raised="12101" data-goal="6897" data-goal2="6897">
 <div class="top"><span class="amt"><span id="raised-label">$0</span> pledged</span><span style="font-weight:600;color:var(--muted)">of the $13,794 needed for all of 2027</span></div>
 <div class="bars">
-<div class="seg now"><div class="bar" role="progressbar" aria-label="Spring 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill" style="width:0%"></span></div><div class="lab"><b>Part one: spring 2027</b><span>$6,897 by December 15</span></div></div>
+<div class="seg now"><div class="bar" role="progressbar" aria-label="Spring 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill" style="width:0%"></span></div><div class="lab"><b>Part one: spring 2027</b><span>$6,897, goal reached</span></div></div>
 <div class="seg next"><div class="bar" role="progressbar" aria-label="Fall 2027 pledges toward goal" aria-valuemin="0" aria-valuemax="6897" aria-valuenow="0"><span id="bar-fill2" style="width:0%"></span></div><div class="lab"><b>Part two: fall 2027</b><span>another $6,897</span></div></div>
 </div>
 <div class="togo"><strong id="togo-label"></strong> <a href="#pledge">Make a pledge</a></div>
@@ -251,7 +251,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <p>We are collecting pledges now. Gifts go to the Foundation, not the City, so every dollar stays with the Teen Center, and every gift is tax deductible. Please do not send checks to the City of Pullman.</p>
 </div>
 <div class="steps">
-<div class="step"><b>Pledge by December 15</b><p>Use the form below, email, or call. No payment yet.</p></div>
+<div class="step"><b>Make a pledge</b><p>Use the form below, email, or call. No payment yet.</p></div>
 <div class="step"><b>Pay by card or check</b><p>Pay online by card or bank transfer, or mail a check to the Foundation at P.O. Box 341. The IRS recognizes the Foundation as a 501(c)(3) public charity, so your gift is tax deductible.</p></div>
 <div class="step"><b>Pay by January 7</b><p>The Foundation grants the funds to the City restricted to the Teen Center, and the program opens on schedule.</p></div>
 </div>
@@ -278,7 +278,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <label>Name for recognition<input type="text" name="credit"></label>
 <label class="check full"><input type="checkbox" name="anon"> Please list my gift as anonymous</label>
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-<p class="small full">Pledges are due December 15 and payment is due January 7. You can pay by card or check, with details just below. Gifts are tax deductible.</p>
+<p class="small full">Payment for spring gifts is due January 7. You can pay by card or check, with details just below. Gifts are tax deductible.</p>
 <p class="full pledge-msg" id="pledge-msg" role="status" aria-live="polite" hidden></p>
 <button type="submit">Send my pledge</button>
 </form>
@@ -310,7 +310,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
 <details><summary>How will the money be used?</summary><p>All of it goes to the program: $5,697 for the coordinator and $1,200 for snacks and activity supplies, covering about 104 afternoons from January 4 to June 10, 2027. No portion goes to Foundation overhead.</p></details>
 <details><summary>What does the program do?</summary><p>A trusted adult coordinator runs structured afternoons from 3:30 to 5:00 with cooking, guest speakers, movies, and gym time. Before the program began in 2024, more than 50 middle schoolers were in the gym each afternoon with no structure, and both Rec Center staff and LMS principals were managing the behavior that followed.</p></details>
 <details><summary>How will sponsors hear about results?</summary><p>Each sponsor receives a short report in June with attendance numbers and a breakdown of spending. Sponsors are thanked publicly unless they prefer to stay anonymous.</p></details>
-<details><summary>What is the deadline?</summary><p>Pledges need to be committed by <b>December 15</b> so the City can confirm the spring schedule. Payment is due by <b>January 7, 2027</b>. The program opens January 4.</p></details>
+<details><summary>Is there a deadline?</summary><p>There is no deadline to pledge. The spring semester is funded and the program opens January 4. Payment for spring gifts is due by <b>January 7, 2027</b>, and new pledges go toward fall 2027.</p></details>
 </div>
 </div>
 </section>
@@ -385,7 +385,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:co
   document.getElementById('bar-fill2').style.width=pct2+'%';
   var left=goal-raised, left2=goal2-over;
   var fmt=function(n){return '$'+n.toLocaleString('en-US');};
-  document.getElementById('togo-label').textContent=left>0?(fmt(left)+' to go to reach the spring goal by December 15.'):(left2>0?'Spring goal reached. Thank you, Pullman. Now funding fall 2027.':'Both 2027 goals reached. Thank you, Pullman.');
+  document.getElementById('togo-label').textContent=left>0?(fmt(left)+' to go to reach the spring goal.'):(left2>0?'Spring goal reached. Thank you, Pullman. Now funding fall 2027.':'Both 2027 goals reached. Thank you, Pullman.');
   var bars=el.querySelectorAll('[role=progressbar]');
   bars[0].setAttribute('aria-valuenow',String(Math.min(raised,goal)));
   bars[1].setAttribute('aria-valuenow',String(Math.min(over,goal2)));
